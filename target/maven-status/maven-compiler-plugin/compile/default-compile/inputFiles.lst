@@ -1,0 +1,11 @@
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/ForecastData.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/ForecastPanel.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/IObserver.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/ISubject.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/IWeatherProvider.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/OpenWeatherAdapter.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/OpenWeatherMapAPI.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/StatisticsPanel.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/WeatherApp.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/WeatherConfig.java
+/Users/abdulrhman/Desktop/it/patterns/weather-app/src/main/java/com/mycompany/weather/app/WeatherStation.java

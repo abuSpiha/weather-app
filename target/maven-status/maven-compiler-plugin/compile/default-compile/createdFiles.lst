@@ -1,0 +1,13 @@
+com/mycompany/weather/app/OpenWeatherMapAPI.class
+com/mycompany/weather/app/WeatherApp$1.class
+com/mycompany/weather/app/WeatherApp.class
+com/mycompany/weather/app/ISubject.class
+com/mycompany/weather/app/IWeatherProvider.class
+com/mycompany/weather/app/OpenWeatherAdapter.class
+com/mycompany/weather/app/ForecastPanel.class
+com/mycompany/weather/app/ForecastData.class
+com/mycompany/weather/app/StatisticsPanel.class
+com/mycompany/weather/app/WeatherConfig.class
+com/mycompany/weather/app/WeatherStation.class
+com/mycompany/weather/app/WeatherApp$2.class
+com/mycompany/weather/app/IObserver.class
